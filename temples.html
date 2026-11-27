@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temple Album – WDD 131 – Javiera Allende Morgado</title>
+  <meta name="description" content="WDD 131 – Dynamic Web Fundamentals Temple Album page by Javiera Allende Morgado, featuring responsive design, mobile menu, and dynamic dates.">
+  <meta name="author" content="Javiera Allende Morgado">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/temples.css">
+  <link rel="stylesheet" href="styles/temples-large.css">
+  <script src="scripts/temples.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-bar">
+      <span class="site-title">Temple Album</span>
+      <button type="button" id="menu-button" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+    </div>
+    <nav id="nav-menu" aria-label="Temple Filter Navigation">
+      <a href="#home">Home</a>
+      <a href="#old">Old</a>
+      <a href="#new">New</a>
+      <a href="#large">Large</a>
+      <a href="#small">Small</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Home</h1>
+    <div class="album-grid">
+      <figure>
+        <img src="images/santiago.webp" alt="Santiago Chile Temple">
+        <figcaption>Santiago Chile Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/santiago.webp" alt="Concepción Chile Temple">
+        <figcaption>Concepción Chile Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/santiago.webp" alt="Antofagasta Chile Temple">
+        <figcaption>Antofagasta Chile Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/location.jpeg" alt="Salt Lake Temple">
+        <figcaption>Salt Lake Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/location.jpeg" alt="Rome Italy Temple">
+        <figcaption>Rome Italy Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/location.jpeg" alt="Lima Peru Temple">
+        <figcaption>Lima Peru Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/santiago.webp" alt="Buenos Aires Argentina Temple">
+        <figcaption>Buenos Aires Argentina Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/location.jpeg" alt="São Paulo Brazil Temple">
+        <figcaption>São Paulo Brazil Temple</figcaption>
+      </figure>
+      <figure>
+        <img src="images/santiago.webp" alt="Tokyo Japan Temple">
+        <figcaption>Tokyo Japan Temple</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Javiera Allende Morgado &bull; Chile</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
