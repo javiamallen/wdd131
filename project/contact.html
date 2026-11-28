@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Feedback – ValorCL</title>
+  <meta name="description" content="Send feedback, rate suggestions, or questions about the ValorCL CLP to UF, UTM, and USD converter.">
+  <meta name="author" content="Javiam Allen">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/ufahoravalor.css">
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/contact.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo">ValorCL</a>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+        <a href="index.html">Converter</a>
+        <a href="guide.html">UF, UTM &amp; USD Guide</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero-box">
+      <p class="hero-tag">Feedback &amp; Inquiries</p>
+      <h1>Contact ValorCL</h1>
+      <p class="hero-lead">Have a suggestion for reference periods, a question about the guide, or feedback on the calculator? Send a note below.</p>
+    </section>
+
+    <section class="card">
+      <h2>Send a Message</h2>
+      <form id="contact-form">
+        <div class="field-row">
+          <label for="sender-name">Full Name <span class="req" aria-label="required">*</span></label>
+          <input type="text" id="sender-name" name="senderName" required autocomplete="name" placeholder="Your name">
+        </div>
+
+        <div class="field-row">
+          <label for="sender-email">Email Address <span class="req" aria-label="required">*</span></label>
+          <input type="email" id="sender-email" name="senderEmail" required autocomplete="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field-row">
+          <label for="topic-select">Topic</label>
+          <select id="topic-select" name="topic">
+            <option value="reference-data">Reference Averages &amp; Rates</option>
+            <option value="guide-content">UF, UTM &amp; USD Guide</option>
+            <option value="feature-request">Feature Request or Feedback</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <label for="message-box">Message <span class="req" aria-label="required">*</span></label>
+          <textarea id="message-box" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+        </div>
+
+        <div class="button-row">
+          <button type="submit" class="btn-primary">Send Message</button>
+        </div>
+      </form>
+
+      <div id="contact-confirmation" class="confirmation-box" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="currentyear"></span> ValorCL &bull; Javiam Allen &bull; Chile</p>
+      <p id="lastModified"></p>
+      <p class="footer-links">
+        <a href="siteplan.html">Site Plan</a> &bull;
+        <a href="references.html">References</a> &bull;
+        <a href="contact.html">Contact</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

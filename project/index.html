@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ValorCL – CLP to UF, UTM &amp; USD Converter</title>
+  <meta name="description" content="Convert Chilean pesos (CLP) to UF, UTM, and USD using weekly and annual reference averages, custom rate overrides, and local browser history.">
+  <meta name="author" content="Javiam Allen">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/ufahoravalor.css">
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/converter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo">ValorCL</a>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main Navigation">
+        <a href="index.html" class="active">Converter</a>
+        <a href="guide.html">UF, UTM &amp; USD Guide</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero-box">
+      <p class="hero-tag">Chilean Unit &amp; Currency Reference</p>
+      <h1>CLP to UF, UTM, and USD Converter</h1>
+      <p class="hero-lead">Calculate equivalent values in Chilean pesos (CLP) using stored weekly or annual reference averages or enter a custom rate for housing leases, taxes, and cross-border budgeting.</p>
+    </section>
+
+    <section class="converter-layout" aria-label="Currency and Unit Calculator">
+      <form id="converter-form" class="card">
+        <h2>Unit &amp; Currency Calculator</h2>
+
+        <div class="field-row">
+          <label for="amount-input">Amount</label>
+          <input type="number" id="amount-input" name="amount" step="any" min="0" value="100000" required>
+        </div>
+
+        <div class="field-row">
+          <label for="unit-select">Reference Unit</label>
+          <select id="unit-select" name="unit">
+            <option value="uf">UF (Unidad de Fomento)</option>
+            <option value="utm">UTM (Unidad Tributaria Mensual)</option>
+            <option value="usd">USD (US Dollar Reference)</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <label for="direction-select">Conversion Direction</label>
+          <select id="direction-select" name="direction">
+            <option value="clp-to-unit">CLP &rarr; Selected Unit</option>
+            <option value="unit-to-clp">Selected Unit &rarr; CLP</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <label for="period-select">Reference Average Period</label>
+          <select id="period-select" name="period"></select>
+        </div>
+
+        <div class="field-row">
+          <label for="custom-rate-input">Custom Rate in CLP <span class="hint">(Optional override)</span></label>
+          <input type="number" id="custom-rate-input" name="customRate" step="0.01" min="1" placeholder="Leave blank to use selected period average">
+        </div>
+
+        <div class="button-row">
+          <button type="submit" class="btn-primary">Calculate Conversion</button>
+          <button type="button" id="save-history-btn" class="btn-secondary">Save to History</button>
+        </div>
+      </form>
+
+      <aside class="card" aria-live="polite">
+        <h2>Conversion Result</h2>
+        <p id="primary-result" class="result-highlight"></p>
+        <p id="rate-summary" class="result-meta"></p>
+        <div id="breakdown-list" class="breakdown-box"></div>
+      </aside>
+    </section>
+
+    <section class="card" aria-labelledby="history-heading">
+      <div class="section-header-inline">
+        <h2 id="history-heading">Saved Conversions</h2>
+        <div class="history-controls">
+          <label for="history-filter" class="sr-only">Filter saved conversions</label>
+          <select id="history-filter">
+            <option value="all">All Units</option>
+            <option value="uf">UF Only</option>
+            <option value="utm">UTM Only</option>
+            <option value="usd">USD Only</option>
+          </select>
+          <button type="button" id="clear-history-btn" class="btn-ghost">Clear History</button>
+        </div>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </section>
+
+    <section aria-labelledby="highlights-heading">
+      <h2 id="highlights-heading">When Each Reference Matters in Chile</h2>
+      <div class="cards-grid">
+        <article class="card info-card">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=75" alt="Residential apartment buildings representing housing and lease contracts in Chile" loading="lazy" width="800" height="450">
+          <h3>Housing &amp; Leases (UF)</h3>
+          <p>Property listings, mortgage installments, and indexed lease agreements frequently quote values in UF so purchasing power adjusts with inflation.</p>
+          <a href="guide.html#uf-section" class="text-link">Read UF guide &rarr;</a>
+        </article>
+
+        <article class="card info-card">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=75" alt="Financial calculator and tax planning notes on a workspace" loading="lazy" width="800" height="450">
+          <h3>Taxes &amp; Municipal Fees (UTM)</h3>
+          <p>Monthly tax brackets, fines, and administrative fees in Chile commonly reference the UTM, making quick CLP conversions essential for planning.</p>
+          <a href="guide.html#utm-section" class="text-link">Read UTM guide &rarr;</a>
+        </article>
+
+        <article class="card info-card">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=75" alt="Global currency exchange and international service billing concept" loading="lazy" width="800" height="450">
+          <h3>International Services &amp; USD</h3>
+          <p>Software tools, digital subscriptions, and remote work invoices often use US dollars, requiring fast CLP comparisons before budgeting.</p>
+          <a href="guide.html#usd-section" class="text-link">Read USD guide &rarr;</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="currentyear"></span> ValorCL &bull; Javiam Allen &bull; Chile</p>
+      <p id="lastModified"></p>
+      <p class="footer-links">
+        <a href="siteplan.html">Site Plan</a> &bull;
+        <a href="references.html">References</a> &bull;
+        <a href="contact.html">Contact</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
