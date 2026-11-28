@@ -1,0 +1,145 @@
+:root {
+  --chile-blue: #0039a6;
+  --chile-blue-dark: #002366;
+  --chile-red: #d52b1e;
+  --surface-bg: #ffffff;
+  --page-bg: #f4f6f9;
+  --text-main: #1a222c;
+  --border-subtle: #d8e0ea;
+  --heading-font: "Lora", Georgia, serif;
+  --body-font: "Source Sans 3", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  background-color: var(--page-bg);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+header {
+  background-color: var(--chile-blue);
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  border-bottom: 5px solid var(--chile-red);
+}
+
+.site-title {
+  font-family: var(--heading-font);
+  font-size: 1.85rem;
+  font-weight: 700;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 540px;
+  object-fit: cover;
+}
+
+.info-box {
+  background-color: var(--surface-bg);
+  margin: 1.25rem 1rem;
+  padding: 1.25rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.info-box h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-family: var(--heading-font);
+  font-size: 1.4rem;
+  color: var(--chile-blue-dark);
+  border-bottom: 2px solid var(--chile-red);
+  padding-bottom: 0.35rem;
+}
+
+.weather-icon-mobile {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0.5rem auto 1rem;
+}
+
+dl {
+  margin: 0;
+}
+
+dl > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+}
+
+dt {
+  font-weight: 600;
+  text-align: right;
+  padding-right: 0.5rem;
+}
+
+dd {
+  margin: 0;
+  text-align: left;
+  padding-left: 0.5rem;
+}
+
+footer {
+  background-color: var(--chile-blue);
+  color: #ffffff;
+  text-align: center;
+  padding: 1.25rem 1rem;
+  border-top: 5px solid var(--chile-red);
+  margin-top: 1.5rem;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+@media screen and (min-width: 768px) {
+  .weather-icon-mobile {
+    display: none;
+  }
+
+  .weather-title::after {
+    content: " \26C5";
+  }
+
+  .info-box {
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(4px);
+    width: 290px;
+    margin: 0;
+    padding: 1.15rem 1.35rem;
+  }
+
+  .data-card {
+    top: 1.5rem;
+    left: 1.5rem;
+  }
+
+  .weather-card {
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+}

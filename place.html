@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chile – WDD 131 – Javiera Allende Morgado</title>
+  <meta name="description" content="WDD 131 – Dynamic Web Fundamentals Country Page about Chile by Javiera Allende Morgado, featuring responsive WebP hero images, weather data, and wind chill calculation.">
+  <meta name="author" content="Javiera Allende Morgado">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/place.css">
+  <script src="scripts/place.js" defer></script>
+</head>
+<body>
+  <header>
+    <span class="site-title">Chile</span>
+  </header>
+
+  <main>
+    <div class="hero">
+      <picture>
+        <source media="(min-width: 768px)" srcset="images/chile-hero-large.webp" type="image/webp">
+        <img src="images/chile-hero-small.webp" alt="Chile’s broad natural landscape stretches toward a distant horizon beneath an expansive sky, creating a quiet, spacious atmosphere." class="hero-img">
+      </picture>
+
+      <section class="info-box data-card" aria-labelledby="data-heading">
+        <h2 id="data-heading">Data</h2>
+        <dl>
+          <div>
+            <dt>Area:</dt>
+            <dd>756,102 sq km</dd>
+          </div>
+          <div>
+            <dt>Population:</dt>
+            <dd>19,629,590</dd>
+          </div>
+          <div>
+            <dt>Capital:</dt>
+            <dd>Santiago</dd>
+          </div>
+          <div>
+            <dt>Languages:</dt>
+            <dd>Spanish</dd>
+          </div>
+          <div>
+            <dt>Currency:</dt>
+            <dd>Chilean Peso (CLP)</dd>
+          </div>
+          <div>
+            <dt>Time Zone:</dt>
+            <dd>UTC-3 / UTC-4</dd>
+          </div>
+          <div>
+            <dt>Calling Code:</dt>
+            <dd>+56</dd>
+          </div>
+          <div>
+            <dt>Internet TLD:</dt>
+            <dd>.cl</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="info-box weather-card" aria-labelledby="weather-heading">
+        <h2 id="weather-heading" class="weather-title">Weather</h2>
+        <img src="images/weather.webp" alt="Partly cloudy weather icon" class="weather-icon-mobile">
+        <dl>
+          <div>
+            <dt>Temperature:</dt>
+            <dd><span id="temp-value">9</span> &deg;C</dd>
+          </div>
+          <div>
+            <dt>Conditions:</dt>
+            <dd>Partly Cloudy</dd>
+          </div>
+          <div>
+            <dt>Wind:</dt>
+            <dd><span id="wind-value">12</span> km/h</dd>
+          </div>
+          <div>
+            <dt>Wind Chill:</dt>
+            <dd><span id="windchill-value">N/A</span></dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Javiera Allende Morgado &bull; Chile</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>

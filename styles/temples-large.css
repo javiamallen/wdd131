@@ -1,0 +1,28 @@
+@media screen and (min-width: 700px) {
+  .header-bar {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  #menu-button {
+    display: none;
+  }
+
+  nav,
+  nav.open {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0 1rem;
+  }
+
+  nav a {
+    padding: 0.8rem 1.25rem;
+  }
+
+  .album-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
