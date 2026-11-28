@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filtered Temple Album – WDD 131 – Javiera Allende Morgado</title>
+  <meta name="description" content="WDD 131 – Dynamic Web Fundamentals Picture Album Enhancement by Javiera Allende Morgado, featuring dynamic temple cards, lazy loading, and interactive filters.">
+  <meta name="author" content="Javiera Allende Morgado">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/filtered-temples.css">
+  <script src="scripts/filtered-temples.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-bar">
+      <span class="site-title">Temple Album</span>
+      <button type="button" id="menu-button" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+    </div>
+    <nav id="nav-menu" aria-label="Temple Filter Navigation">
+      <a href="#home" data-filter="home" class="active">Home</a>
+      <a href="#old" data-filter="old">Old</a>
+      <a href="#new" data-filter="new">New</a>
+      <a href="#large" data-filter="large">Large</a>
+      <a href="#small" data-filter="small">Small</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 id="page-heading">Home</h1>
+    <div id="temple-cards" class="temple-grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Javiera Allende Morgado &bull; Chile</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>

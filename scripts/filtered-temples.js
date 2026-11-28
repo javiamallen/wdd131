@@ -70,14 +70,6 @@ const temples = [
     area: 253015,
     imageUrl:
       "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/salt-lake-city-utah/400x250/salt-lake-temple-37762.jpg"
-  },
-  {
-    templeName: "Concepción Chile",
-    location: "Concepción, Chile",
-    dedicated: "2018, October, 28",
-    area: 23095,
-    imageUrl:
-      "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/concepcion-chile/400x250/concepcion-chile-temple-1037846-wallpaper.jpg"
   }
 ];
 
