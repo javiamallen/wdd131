@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Confirmation – WDD 131 – Javiera Allende Morgado</title>
+  <meta name="description" content="Confirmation page for submitted product reviews on WDD 131 Dynamic Web Fundamentals by Javiera Allende Morgado.">
+  <meta name="author" content="Javiera Allende Morgado">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/form.css">
+  <script src="scripts/review.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Review Submitted</h1>
+  </header>
+
+  <main>
+    <section class="confirmation-card" aria-labelledby="confirmation-heading">
+      <h2 id="confirmation-heading">Thank You for Your Review</h2>
+      <p class="counter-banner">
+        Total reviews completed: <strong id="review-count">0</strong>
+      </p>
+
+      <dl id="submitted-summary" class="summary-list"></dl>
+
+      <div class="form-actions">
+        <a href="form.html" class="back-link">Submit Another Review</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Javiera Allende Morgado &bull; Chile</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
