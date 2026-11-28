@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ValorCL – Site Plan – WDD 131 – Javiera Allende Morgado</title>
+  <meta name="description" content="Website planning document for ValorCL, a CLP to UF, UTM, and USD converter and Chilean financial reference guide by Javiera Allende Morgado.">
+  <meta name="author" content="Javiera Allende Morgado">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">WDD 131 – Website Planning Document</p>
+      <h1>ValorCL Site Plan</h1>
+      <p class="subtitle">CLP to UF, UTM, and USD Converter &amp; Chilean Financial Guide</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="site-name" class="plan-card">
+      <h2>1. Site Name</h2>
+      <p><strong>ValorCL</strong> (optional domain: <code>valorcl.cl</code>)</p>
+      <p>The name combines <em>Valor</em> (value/rate) and <em>CL</em> (Chile), making it short, memorable, and clear for a Chilean unit and currency reference tool designed for everyday conversions and portfolio presentation.</p>
+    </section>
+
+    <section id="site-purpose" class="plan-card">
+      <h2>2. Site Purpose</h2>
+      <p>ValorCL provides a fast, responsive, and self-contained informational web tool for converting Chilean pesos (CLP) to Unidad de Fomento (UF), Unidad Tributaria Mensual (UTM), and US dollars (USD). It uses a local dataset of reference values and custom rate inputs, saves recent conversions in <code>localStorage</code>, explains how each unit is used in Chile (housing, leases, taxes, and daily budgeting), and includes a contact/feedback form.</p>
+    </section>
+
+    <section id="scenarios" class="plan-card">
+      <h2>3. Target Audience Scenarios</h2>
+      <ul>
+        <li>How much is a monthly apartment lease or property price quoted in UF converted into Chilean pesos (CLP)?</li>
+        <li>How can I quickly convert a CLP amount into UTM or USD using reference values or a custom rate and review my recent conversions?</li>
+        <li>Where can I find a clear, practical explanation of when UF and UTM apply in Chile before signing a contract or preparing a budget?</li>
+      </ul>
+    </section>
+
+    <section id="color-scheme" class="plan-card">
+      <h2>4. Color Scheme</h2>
+      <p>This planning document applies the selected ValorCL palette directly across its layout and components:</p>
+      <ul class="swatch-list">
+        <li>
+          <span class="swatch swatch-navy" aria-hidden="true"></span>
+          <strong>Deep Navy (#0f2942):</strong> Used for header/footer backgrounds, primary section headings, and high-contrast structural accents.
+        </li>
+        <li>
+          <span class="swatch swatch-emerald" aria-hidden="true"></span>
+          <strong>Emerald Green (#0d7a5f):</strong> Used for secondary highlights, active indicators, and callout borders.
+        </li>
+        <li>
+          <span class="swatch swatch-surface" aria-hidden="true"></span>
+          <strong>Crisp White (#ffffff) &amp; Soft Slate (#f4f7fa):</strong> Used for card surfaces (<code>#ffffff</code>) and page background (<code>#f4f7fa</code>) with dark slate text (<code>#18222f</code>) for strong readability.
+        </li>
+      </ul>
+    </section>
+
+    <section id="typography" class="plan-card">
+      <h2>5. Typography</h2>
+      <p>Two Google Fonts are selected and actively applied on this document:</p>
+      <ul>
+        <li><strong>Merriweather (Serif):</strong> Applied to main headings (<code>h1</code> and <code>h2</code>) for an editorial, trustworthy financial tone.</li>
+        <li><strong>Plus Jakarta Sans (Sans-serif):</strong> Applied to body copy, lists, labels, and wireframe blocks for crisp legibility across screens.</li>
+      </ul>
+    </section>
+
+    <section id="wireframes" class="plan-card">
+      <h2>6. Wireframes</h2>
+      <p>Planned layout structure for the ValorCL home page across mobile and wider desktop viewports:</p>
+      <div class="wireframe-grid">
+        <div class="wireframe-box">
+          <h3>Mobile View (&lt; 768px)</h3>
+          <div class="wf-stack">
+            <div class="wf-block wf-header">Header + Nav Toggle</div>
+            <div class="wf-block wf-hero">Hero Title + Intro</div>
+            <div class="wf-block wf-calc">CLP &harr; UF / UTM / USD Converter</div>
+            <div class="wf-block wf-rates">Reference Rates Summary</div>
+            <div class="wf-block wf-guide">Guide &amp; Scenarios</div>
+            <div class="wf-block wf-footer">Footer</div>
+          </div>
+        </div>
+
+        <div class="wireframe-box">
+          <h3>Desktop View (&ge; 768px)</h3>
+          <div class="wf-desktop">
+            <div class="wf-block wf-header wf-span-2">Header + Horizontal Navigation</div>
+            <div class="wf-block wf-hero wf-span-2">Hero Banner &amp; Quick Summary</div>
+            <div class="wf-block wf-calc">Converter Tool &amp; History</div>
+            <div class="wf-block wf-rates">Reference Table &amp; Custom Rate</div>
+            <div class="wf-block wf-guide wf-span-2">Informational Guide (UF, UTM, USD)</div>
+            <div class="wf-block wf-footer wf-span-2">Footer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Javiera Allende Morgado &bull; ValorCL Site Plan (WDD 131)</p>
+    </div>
+  </footer>
+</body>
+</html>
